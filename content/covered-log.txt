@@ -2588,3 +2588,43 @@
 2026-11-29 | local-Philadelphia | teachers union 25 million plan save schools
 2026-11-29 | local-Atlanta | council bridge safety reviews airport spending
 2026-11-29 | local-Washington D.C. | mayor-elect Lewis George transition team
+2026-11-30 | top | Kim Jong Un China state visit
+2026-11-30 | politics | Carney China automakers trade fallback
+2026-11-30 | politics | PBO deficit revised 63.3 billion
+2026-11-30 | tech-ai | OpenAI countersues Apple trade secrets
+2026-11-30 | tech-ai | Musk Google SpaceX compute lease
+2026-11-30 | business-markets | StatCan GDP market reaction loonie
+2026-11-30 | business-markets | Canada Goose Q2 loss DTC decline
+2026-11-30 | science-discovery | Webb little red dots black holes explained
+2026-11-30 | science-discovery | Ames crystal growth materials prediction
+2026-11-30 | health-medicine | Eli Lilly Foundayo GLP-1 Health Canada
+2026-11-30 | health-medicine | FDA gefurulimab myasthenia gravis
+2026-11-30 | global-affairs | Pakistan troops Saudi Arabia Houthi
+2026-11-30 | global-affairs | Kim Dandong visit South Korea political split
+2026-11-30 | economy-personal-finance | Canada bond yield mortgage rates
+2026-11-30 | economy-personal-finance | Canada gas grocery prices easing
+2026-11-30 | education-research | U of T OISE kindergarten readiness math
+2026-11-30 | education-research | McGill rare disease genetic therapy workflow
+2026-11-30 | sports | Auburn Alabama Iron Bowl upset
+2026-11-30 | sports | Patriots Chargers rout Maye injury
+2026-11-30 | entertainment-pop-culture | Hunger Games Thanksgiving box office
+2026-11-30 | entertainment-pop-culture | Coi Leray Multi album announcement
+2026-11-30 | philosophy-ideas | Cyber Monday AI shopping agents Buddhist economics
+2026-11-30 | also-worth-knowing | CPSC Kakgold Cummins recalls
+2026-11-30 | also-worth-knowing | Voyager 1 light-day milestone
+2026-11-30 | local-Toronto | council speaker turnover Nunziata Malik
+2026-11-30 | local-Vancouver | council renter protection motion
+2026-11-30 | local-Montreal | NDG car tree fatal crash
+2026-11-30 | local-Ottawa | O-Train Confederation Line East testing
+2026-11-30 | local-Kitchener-Waterloo | fire in Ayr weekly roundup
+2026-11-30 | local-Guelph | Allan's Dam emergency stabilization
+2026-11-30 | local-Vaughan | industrial building permits ranking
+2026-11-30 | local-Kingston | Queen's University climate health funding
+2026-11-30 | local-New York City | Citi Bike e-bike price pressure Mamdani
+2026-11-30 | local-Los Angeles | Manhattan Beach earthquake
+2026-11-30 | local-Chicago | Magnificent Mile revival leasing
+2026-11-30 | local-Houston | group home stabbing southwest Houston
+2026-11-30 | local-Dallas | ForwardDallas land use zoning
+2026-11-30 | local-Philadelphia | Sixers Flyers arena construction manager
+2026-11-30 | local-Atlanta | BeltLine land rights secured
+2026-11-30 | local-Washington D.C. | clean energy budget cuts advocacy
