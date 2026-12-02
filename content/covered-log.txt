@@ -2669,3 +2669,46 @@
 2026-12-01 | local-Philadelphia | news outlets rally advertising tax
 2026-12-01 | local-Atlanta | Spirit of Atlanta hospitality hiring initiative
 2026-12-01 | local-Washington D.C. | Gold Line Metro bus route community input
+2026-12-02 | top | Russian strikes Kyiv UK ambassador
+2026-12-02 | global-affairs | UK summons Russian ambassador Kyiv
+2026-12-02 | global-affairs | Jensen Huang Nvidia Congress testimony
+2026-12-02 | politics | Stellantis Brampton Ottawa funding dispute
+2026-12-02 | politics | Quebec PQ first parliamentary session
+2026-12-02 | business-markets | Canada forestry wood tariffs slump
+2026-12-02 | business-markets | Anthropic record IPO Nasdaq debut
+2026-12-02 | economy-personal-finance | BC plywood mill shift cuts
+2026-12-02 | economy-personal-finance | Canada GDP beats BoC rate hike odds
+2026-12-02 | tech-ai | Microsoft 365 Copilot outage
+2026-12-02 | tech-ai | Nvidia Colette Kress interim CEO
+2026-12-02 | science-discovery | Arctic rhino fossil itjilik
+2026-12-02 | science-discovery | NWT Ediacaran fossil site
+2026-12-02 | science-discovery | Alberta hadrosaur Plesiolophus
+2026-12-02 | health-medicine | Ontario LTC rapid testing ER visits
+2026-12-02 | health-medicine | U of T full-fat dairy trial
+2026-12-02 | health-medicine | Lancet Oncology precision cancer equity
+2026-12-02 | education-research | journals non-significant results misuse
+2026-12-02 | education-research | Buffalo chili gestational diabetes study
+2026-12-02 | sports | MLB owners lockout salary cap
+2026-12-02 | sports | Capitals shutout Canucks Thompson
+2026-12-02 | entertainment-pop-culture | Grammy nominations Beyonce RAYE
+2026-12-02 | entertainment-pop-culture | Sobey Art Award Lotus Kang
+2026-12-02 | entertainment-pop-culture | Jalen Brunson hosts SNL KATSEYE
+2026-12-02 | philosophy-ideas | Grammy Aristotle eudaimonia flourishing
+2026-12-02 | also-worth-knowing | magnetic robot toy recall
+2026-12-02 | also-worth-knowing | erect-crested penguin drone survey
+2026-12-02 | local-Toronto | TTC seasonal service changes
+2026-12-02 | local-Vancouver | IIO investigates VPD arrest injury
+2026-12-02 | local-Montreal | Metro special constables security plan
+2026-12-02 | local-Ottawa | OC Transpo safety reporting app
+2026-12-02 | local-Kitchener-Waterloo | Cowan Recreation Centre reopens
+2026-12-02 | local-Guelph | federal housing funding announcement
+2026-12-02 | local-Vaughan | YRP pellet gun home damage
+2026-12-02 | local-Kingston | renters affordability protest rally
+2026-12-02 | local-New York City | Mamdani school budget cuts enrollment
+2026-12-02 | local-Los Angeles | LAHSA HUD funding settlement county
+2026-12-02 | local-Chicago | Uptown health center new clinic
+2026-12-02 | local-Houston | HISD state takeover local control path
+2026-12-02 | local-Dallas | police training center state funding
+2026-12-02 | local-Philadelphia | Christmas Village fatal shooting no charges
+2026-12-02 | local-Atlanta | Emory Healthcare 1000 transplants record
+2026-12-02 | local-Washington D.C. | Jamal Holtz interim councilmember sworn
