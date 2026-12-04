@@ -2754,3 +2754,45 @@
 2026-12-03 | local-Philadelphia | advertising tax withdrawn nonprofit gap
 2026-12-03 | local-Atlanta | Arthur Blank CEO transition Shimer
 2026-12-03 | local-Washington D.C. | utility renewable interconnection bill
+2026-12-04 | top | Zaporizhzhia nuclear plant ceasefire proposal
+2026-12-04 | global-affairs | France minimum wage protests
+2026-12-04 | global-affairs | Sweden Kristersson second term
+2026-12-04 | politics | Canada byelections six ridings campaign
+2026-12-04 | politics | US government shutdown Dec11 deadline
+2026-12-04 | economy-personal-finance | TFSA contribution limit 2027
+2026-12-04 | economy-personal-finance | Bank of Canada rate decision outlook
+2026-12-04 | business-markets | Wall Street bitcoin slide cybersecurity stocks
+2026-12-04 | business-markets | Ontario Stanpac tariff layoffs
+2026-12-04 | tech-ai | AI chip export tracking bills Congress
+2026-12-04 | tech-ai | Canadian banks block AI agents accounts
+2026-12-04 | science-discovery | Mercury X-ray telescope first light
+2026-12-04 | science-discovery | psychedelics mice decision-making study
+2026-12-04 | health-medicine | Mount Sinai suicide genetics study
+2026-12-04 | health-medicine | UCLA GLP-1 HIV heart trial
+2026-12-04 | education-research | Harvard cellphone ban study
+2026-12-04 | education-research | uOttawa AI emotional support distress study
+2026-12-04 | sports | Rangers 10-3 Sharks
+2026-12-04 | sports | Thunder comeback Nets Gilgeous-Alexander
+2026-12-04 | sports | Panthers Hubbard rout Buccaneers
+2026-12-04 | entertainment-pop-culture | Hunger Games Thanksgiving box office
+2026-12-04 | entertainment-pop-culture | SNL December hosting lineup
+2026-12-04 | entertainment-pop-culture | John Legend Muse tour dates
+2026-12-04 | philosophy-ideas | Aquinas just war nuclear plant ceasefire
+2026-12-04 | also-worth-knowing | Guinness World Records Day donut stunt
+2026-12-04 | also-worth-knowing | asteroid 2026 QQ8 safe flyby
+2026-12-04 | local-Toronto | 2027 budget process begins
+2026-12-04 | local-Vancouver | Downtown Eastside park designation
+2026-12-04 | local-Montreal | transition hub vulnerable residents Notre-Dame
+2026-12-04 | local-Ottawa | Billings Bridge reopens transit work
+2026-12-04 | local-Kitchener-Waterloo | William Street property surplus
+2026-12-04 | local-Guelph | Leanne Caron new mayor
+2026-12-04 | local-Vaughan | speed cameras York Region pushback
+2026-12-04 | local-Kingston | council pay structure new term
+2026-12-04 | local-New York City | congestion pricing ridership MTA
+2026-12-04 | local-Los Angeles | sidewalk repairs Olympic venues
+2026-12-04 | local-Chicago | landlord registry bike lane fight December
+2026-12-04 | local-Houston | HR Neighborhoods directors confirmed
+2026-12-04 | local-Dallas | Wings relocation downtown incentive
+2026-12-04 | local-Philadelphia | Thanksgiving storm flooding aftermath
+2026-12-04 | local-Atlanta | short-term rental rules debate
+2026-12-04 | local-Washington D.C. | youth curfew extension
