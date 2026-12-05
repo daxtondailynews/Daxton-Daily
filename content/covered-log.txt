@@ -2796,3 +2796,45 @@
 2026-12-04 | local-Philadelphia | Thanksgiving storm flooding aftermath
 2026-12-04 | local-Atlanta | short-term rental rules debate
 2026-12-04 | local-Washington D.C. | youth curfew extension
+2026-12-05 | top | Russia massive strikes Kyiv Kaniv
+2026-12-05 | politics | Schumer re-elected Senate Democratic leader
+2026-12-05 | politics | Alberta electoral map court challenge
+2026-12-05 | tech-ai | Nvidia OpenAI revenue growth doubt
+2026-12-05 | tech-ai | Canada government AI-assisted cyberattack
+2026-12-05 | tech-ai | Anthropic AI post-quantum encryption weakness
+2026-12-05 | business-markets | Scotiabank Q4 earnings profit gain
+2026-12-05 | business-markets | TSX snaps win streak AI cools
+2026-12-05 | science-discovery | Europa Clipper Earth flyby
+2026-12-05 | science-discovery | triple-star system should not exist
+2026-12-05 | health-medicine | Johns Hopkins toddler concussion underdiagnosis
+2026-12-05 | health-medicine | MD Anderson HER2 esophageal brain metastases
+2026-12-05 | global-affairs | Haiti gang stronghold Gran Ravin retaken
+2026-12-05 | global-affairs | Houthi drone Saudi gas facility
+2026-12-05 | economy-personal-finance | Canada unemployment 6.4 percent November
+2026-12-05 | economy-personal-finance | US payrolls fall November jobless 4 percent
+2026-12-05 | education-research | Canadian childhood literacy all-time low
+2026-12-05 | education-research | UNICEF foundational learning assessment gap
+2026-12-05 | sports | Utah Texas Tech Big 12 championship
+2026-12-05 | sports | Gauthier Ducks Kraken goal record pace
+2026-12-05 | entertainment-pop-culture | National Board of Review Project Hail Mary
+2026-12-05 | entertainment-pop-culture | GTA VI soundtrack Billboard 200 number one
+2026-12-05 | entertainment-pop-culture | NCIS New York Cupertino CBS renewal
+2026-12-05 | philosophy-ideas | Haiti Hobbes Leviathan state legitimacy
+2026-12-05 | also-worth-knowing | 31 new deep-sea species Brazil
+2026-12-05 | also-worth-knowing | 847 million Powerball unclaimed New Jersey
+2026-12-05 | local-Toronto | Rockcliffe-Smythe shooting two injured
+2026-12-05 | local-Vancouver | Larry Campbell DTES advisor contract ended
+2026-12-05 | local-Montreal | 2027 budget 6 billion road repair
+2026-12-05 | local-Ottawa | Tom Brown Arena structural closure
+2026-12-05 | local-Kitchener-Waterloo | Mannheim water treatment capacity
+2026-12-05 | local-Guelph | Spirit of the Season festival
+2026-12-05 | local-Vaughan | Santafest Parade Major Mackenzie Drive
+2026-12-05 | local-Kingston | Frontenacs OHL loss Barrie Colts
+2026-12-05 | local-New York City | Chelsea NYCHA demolition tenant rally
+2026-12-05 | local-Los Angeles | Metro D Line extension budget increase
+2026-12-05 | local-Chicago | CPS midyear budget cuts warning
+2026-12-05 | local-Houston | Whitmire limits HPD ICE cooperation
+2026-12-05 | local-Dallas | Deep Ellum safety Halloween shootings
+2026-12-05 | local-Philadelphia | Parker commercial corridor housing zoning
+2026-12-05 | local-Atlanta | MARTA new rail cars safety certification
+2026-12-05 | local-Washington D.C. | Congress probes DC tax lien system
