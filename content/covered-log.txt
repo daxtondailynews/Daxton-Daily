@@ -2838,3 +2838,47 @@
 2026-12-05 | local-Philadelphia | Parker commercial corridor housing zoning
 2026-12-05 | local-Atlanta | MARTA new rail cars safety certification
 2026-12-05 | local-Washington D.C. | Congress probes DC tax lien system
+2026-12-06 | top | Iran Hormuz tanker mine strikes
+2026-12-06 | politics | Carney climate target Bill C-39
+2026-12-06 | politics | Trump bipartisan permitting law signed
+2026-12-06 | tech-ai | Nvidia Huang chip smuggling testimony
+2026-12-06 | tech-ai | Sanders AI national emergency speech
+2026-12-06 | tech-ai | NHS AI heart attack risk tool
+2026-12-06 | business-markets | RBC CIBC Q4 earnings dividends
+2026-12-06 | business-markets | Wall Street OpenAI revenue selloff
+2026-12-06 | science-discovery | Adelaide pyramidalis muscle discovery
+2026-12-06 | science-discovery | Zap Energy fusion milestones
+2026-12-06 | health-medicine | VIU endometrial tumour imaging
+2026-12-06 | health-medicine | CIHR health system researcher funding
+2026-12-06 | health-medicine | US measles cases 2026 total
+2026-12-06 | global-affairs | Duterte impeachment trial testimony
+2026-12-06 | global-affairs | Alaska Aleutian earthquake aftershocks
+2026-12-06 | economy-personal-finance | Toronto home sales November decline
+2026-12-06 | economy-personal-finance | OAS quarterly payment increase
+2026-12-06 | education-research | Teacher coaching study no payoff
+2026-12-06 | education-research | Teens AI schoolwork critical thinking
+2026-12-06 | sports | Georgia Alabama SEC championship
+2026-12-06 | sports | Predators Blackhawks shutout Stamkos
+2026-12-06 | sports | Chiefs Rams Walker touchdown win
+2026-12-06 | entertainment-pop-culture | Avengers Dune box office forecast
+2026-12-06 | entertainment-pop-culture | Game Awards GTA VI nominations
+2026-12-06 | entertainment-pop-culture | Celine Dion Hyde Park 2027
+2026-12-06 | philosophy-ideas | Mill disagreement UTS study
+2026-12-06 | also-worth-knowing | Harppa high chair recall
+2026-12-06 | also-worth-knowing | Hunt Arsenal climbing aider recall
+2026-12-06 | local-Toronto | Toronto AI data centre moratorium
+2026-12-06 | local-Vancouver | Vancouver home sales November decline
+2026-12-06 | local-Montreal | PWHL Victoire season opener win
+2026-12-06 | local-Ottawa | Ottawa unemployment five-year high
+2026-12-06 | local-Kitchener-Waterloo | Kitchener holiday market opens
+2026-12-06 | local-Guelph | Guelph Hitachi mining haul trucks
+2026-12-06 | local-Vaughan | Vaughan fatal two-vehicle crash
+2026-12-06 | local-Kingston | Kingston value-for-money service review
+2026-12-06 | local-New York City | NYC juvenile detention death probe
+2026-12-06 | local-Los Angeles | LA council seat vacancy Raman
+2026-12-06 | local-Chicago | Chicago Bears stadium bill passed
+2026-12-06 | local-Houston | Houston METRO service cuts hearing
+2026-12-06 | local-Dallas | Dallas officers indicted administrative leave
+2026-12-06 | local-Philadelphia | Philadelphia SEPTA transit access fund
+2026-12-06 | local-Atlanta | Atlanta police chief retirement
+2026-12-06 | local-Washington D.C. | DC Metro bus service expansion
