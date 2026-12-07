@@ -14,8 +14,9 @@ on:
   workflow_run:
     workflows: ["Publish pending editions"]
     types: [completed]
-  schedule:
-    - cron: "0 13 * * *"
+  # Paused 2026-12-07 along with the morning routine; restore to resume.
+  # schedule:
+  #   - cron: "0 13 * * *"
   workflow_dispatch:
     inputs:
       test_email:
